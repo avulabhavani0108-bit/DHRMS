@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DHRMS - Kerala</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Digital Health Record Management System</h1>
+        <p>For Migrant Workers in Kerala</p>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Enter Worker Health Details</h2>
+            <form id="healthForm">
+                <label>Name:</label>
+                <input type="text" id="name" required>
+
+                <label>Age:</label>
+                <input type="number" id="age" required>
+
+                <label>Gender:</label>
+                <select id="gender" required>
+                    <option value="">Select</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label>Health Status:</label>
+                <input type="text" id="health" required>
+
+                <button type="submit">Save Record</button>
+            </form>
+        </section>
+
+        <section class="records-section">
+            <h2>Saved Records</h2>
+            <ul id="recordsList"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
